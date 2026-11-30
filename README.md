@@ -22,4 +22,4 @@ npx skills add Amamiyashi0n/no-defensive-programming --skill no-defensive-progra
 
 > 用 no-defensive-programming 审查这次修改。先用一个代表性的输入走真实入口，确认问题发生在哪里，再决定要补哪条检查。
 
-各客户端共用同一份 [SKILL.md](SKILL.md)。
+各客户端共用同一份 [SKILL.md](SKILL.md)。修订与验证本技能的方法见 [MAINTENANCE.md](MAINTENANCE.md)。
