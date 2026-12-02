@@ -1,7 +1,7 @@
 interface:
   display_name: 避免过度防御性编程
-  short_description: 从真实用例出发，用测试验证结论，定位失败并避免不必要的防御性代码
-  default_prompt: 使用 $no-defensive-programming 完成本次编程任务，验证实际结果，并根据预期行为分析出现的差异。
+  short_description: 保持完整意图理解与契约闭环，按对等实证剔除无依据防御校验、静默吞错与过度抽象
+  default_prompt: 使用 $no-defensive-programming 推进本次任务：保持对意图与既有契约的完整理解，用对等最小验证确认行为，剔除无依据的防御校验、吞错兜底与过度抽象。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
